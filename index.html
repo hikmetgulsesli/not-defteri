@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not Defteri</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__title">Not Defteri</h1>
+        <button class="btn btn--primary" id="addNoteBtn" aria-label="Yeni not ekle">+</button>
+    </header>
+
+    <main class="main">
+        <div class="notes-grid" id="notesGrid"></div>
+        
+        <div class="empty-state" id="emptyState" hidden>
+            <div class="empty-state__icon">📝</div>
+            <p class="empty-state__text">Henüz notunuz yok</p>
+            <button class="btn btn--primary" id="addFirstNoteBtn">İlk notu ekle</button>
+        </div>
+    </main>
+
+    <div class="modal" id="noteModal" hidden>
+        <div class="modal__backdrop" id="modalBackdrop"></div>
+        <div class="modal__content" role="dialog" aria-labelledby="modalTitle">
+            <div class="modal__header">
+                <h2 class="modal__title" id="modalTitle">Yeni Not</h2>
+                <button class="modal__close" id="modalClose" aria-label="Kapat">×</button>
+            </div>
+            <form class="modal__form" id="noteForm">
+                <input type="hidden" id="noteId">
+                <div class="form-group">
+                    <label for="noteTitle" class="form-label">Başlık</label>
+                    <input type="text" id="noteTitle" class="form-input" placeholder="Not başlığı..." required>
+                </div>
+                <div class="form-group">
+                    <label for="noteContent" class="form-label">İçerik</label>
+                    <textarea id="noteContent" class="form-textarea" placeholder="Not içeriği..." rows="8"></textarea>
+                </div>
+                <div class="modal__actions">
+                    <button type="button" class="btn btn--secondary" id="cancelBtn">İptal</button>
+                    <button type="submit" class="btn btn--primary">Kaydet</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

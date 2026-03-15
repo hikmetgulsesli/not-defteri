@@ -1,0 +1,492 @@
+[
+  {
+    "screenId": "305571f808a64233ba65c57f9ed01979",
+    "screenTitle": "Not Defteri Empty State",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "search",
+        "line": 41
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 44
+      },
+      {
+        "type": "button",
+        "label": "add\nYeni Not Oluştur",
+        "line": 62
+      },
+      {
+        "type": "button",
+        "label": "add",
+        "line": 70
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit_note]",
+        "line": 36
+      },
+      {
+        "type": "button",
+        "label": "[icon: search]",
+        "line": 42
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 45
+      },
+      {
+        "type": "button",
+        "label": "[icon: note_add]",
+        "line": 54
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 63
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 71
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "search",
+        "line": 41
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 44
+      },
+      {
+        "type": "button",
+        "label": "add\nYeni Not Oluştur",
+        "line": 62
+      },
+      {
+        "type": "button",
+        "label": "add",
+        "line": 70
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit_note]",
+        "line": 36
+      },
+      {
+        "type": "button",
+        "label": "[icon: search]",
+        "line": 42
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 45
+      },
+      {
+        "type": "button",
+        "label": "[icon: note_add]",
+        "line": 54
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 63
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 71
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 10,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "7ffc26f5db19439da0fc012ea555129e",
+    "screenTitle": "Not Defteri Dashboard",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 51
+      },
+      {
+        "type": "button",
+        "label": "grid_view",
+        "line": 63
+      },
+      {
+        "type": "button",
+        "label": "view_list",
+        "line": 66
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 78
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 79
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 99
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 100
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 124
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 125
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 145
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "add",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit_document]",
+        "line": 42
+      },
+      {
+        "type": "button",
+        "label": "[icon: search]",
+        "line": 48
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 52
+      },
+      {
+        "type": "button",
+        "label": "[icon: grid_view]",
+        "line": 64
+      },
+      {
+        "type": "button",
+        "label": "[icon: view_list]",
+        "line": 67
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 78
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 79
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 99
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 100
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 124
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 125
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 145
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 191
+      },
+      {
+        "type": "input",
+        "label": "Notlarda ara...",
+        "inputType": "text",
+        "placeholder": "Notlarda ara...",
+        "line": 49
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 51
+      },
+      {
+        "type": "button",
+        "label": "grid_view",
+        "line": 63
+      },
+      {
+        "type": "button",
+        "label": "view_list",
+        "line": 66
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 78
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 79
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 99
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 100
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 124
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 125
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 145
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "edit",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "delete",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "add",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit_document]",
+        "line": 42
+      },
+      {
+        "type": "button",
+        "label": "[icon: search]",
+        "line": 48
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 52
+      },
+      {
+        "type": "button",
+        "label": "[icon: grid_view]",
+        "line": 64
+      },
+      {
+        "type": "button",
+        "label": "[icon: view_list]",
+        "line": 67
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 78
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 79
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 99
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 100
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 124
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 125
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 145
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "[icon: edit]",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete]",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 191
+      }
+    ],
+    "inputs": [
+      {
+        "type": "input",
+        "label": "Notlarda ara...",
+        "inputType": "text",
+        "placeholder": "Notlarda ara...",
+        "line": 49
+      }
+    ],
+    "hardcodedData": [],
+    "totalInteractive": 31,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "bd065b0f8be5470e8ff7f4910c7bbe02",
+    "screenTitle": "Delete Confirmation Dialog - Not Defteri",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "İptal",
+        "line": 84
+      },
+      {
+        "type": "button",
+        "label": "Sil",
+        "line": 87
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete_forever]",
+        "line": 73
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "İptal",
+        "line": 84
+      },
+      {
+        "type": "button",
+        "label": "Sil",
+        "line": 87
+      },
+      {
+        "type": "button",
+        "label": "[icon: delete_forever]",
+        "line": 73
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 3,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
